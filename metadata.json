@@ -1,0 +1,5 @@
+{
+  "name": "Vedant Industries JARVIS HUD",
+  "description": "A futuristic Iron Man-style HUD with real-time face tracking and AR overlays.",
+  "requestFramePermissions": ["camera"]
+}
